@@ -5,6 +5,25 @@ description: "Curriculum vitae of Hieu Nguyen, macroeconomic research analyst ba
 
 I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My research focuses on the Vietnamese macroeconomy, including monetary policy, exchange rates, interest rates, and government bond markets. I also study how US and Chinese policy decisions and geopolitical shifts affect Vietnam and other emerging markets in ASEAN.
 
+## Education
+
+- B.A. in English Linguistics, University of Social Sciences and Humanities, VNU-HCM (expected 2027)
+- B.A. in Finance, Banking University of Ho Chi Minh City (2019)
+
+## Professional Experience
+
+- Research Analyst, Treasury and Capital Markets Division, a commercial bank in Vietnam (present)
+
+  Macro strategy reports and market briefs on exchange rates, interbank liquidity, government bond yields, inflation and global monetary policy, in English and Vietnamese.
+
+- Corporate Credit, a commercial bank in Vietnam
+
+- Retail Credit, a commercial bank in Vietnam
+
+## Languages
+
+- Vietnamese (native), English (professional working proficiency), Chinese (beginner)
+
 [Download CV (PDF)](files/cv.pdf){.btn .btn-primary}
 
 See also my [research papers](research.qmd) and [reports and analysis](reports/index.qmd).

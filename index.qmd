@@ -38,6 +38,11 @@ I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My res
 - The US and Chinese economies and their spillovers to Vietnam and ASEAN
 - Geopolitics and business cycles
 
+## Education
+
+- B.A. in English Linguistics, University of Social Sciences and Humanities, Vietnam National University, Ho Chi Minh City (expected 2027)
+- B.A. in Finance, Banking University of Ho Chi Minh City (2019)
+
 ## Latest reports
 
 ::: {#latest-reports}
