@@ -3,7 +3,7 @@ title: "Title of the report"
 subtitle: "Subtitle of the report"
 date: 2026-01-31                  # Year-Month-Day
 author: Hieu Nguyen
-categories: [China]               # China, ASEAN, Global Macro, FX & Rates
+categories: [Vietnam]             # Vietnam, China, ASEAN, Global Macro, FX & Rates
 report-tags: "tag one, tag two"
 description: "One or two sentences. Shown in the reports list and in link previews."
 abstract: |

@@ -67,7 +67,7 @@ Good to know:
 
 - **Download button:** it appears only when the file named after `pdf:` is in the same folder. If the button is missing, check the file name.
 - **How to cite:** this box is written for you from the title, author and date.
-- **Categories:** use `China`, `ASEAN`, `Global Macro` or `FX & Rates`. You can use more than one: `[China, FX & Rates]`. Spell them the same way each time.
+- **Categories:** use `Vietnam`, `China`, `ASEAN`, `Global Macro` or `FX & Rates`. You can use more than one: `[Vietnam, FX & Rates]`. Spell them the same way each time.
 - **Tags:** write them on the `report-tags` line, with commas between them.
 - **More figures and tables:** give each its own label, such as `#fig-two` or `#tbl-two`. Labels must start with `fig-` or `tbl-`. Numbers are added for you.
 - **Footnotes:** write `[^2]` in the text and `[^2]: Your note.` on its own line.

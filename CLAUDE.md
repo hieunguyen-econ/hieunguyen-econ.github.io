@@ -2,7 +2,7 @@
 
 Personal academic website of Hieu Nguyen, a macroeconomic research analyst in Ho Chi Minh City. Quarto website, published to GitHub Pages at https://hieunguyen-econ.github.io.
 
-**Research focus:** the Vietnamese macroeconomy (monetary policy, exchange rates, interest rates, government bond markets), and how US and Chinese policy and geopolitical shifts affect Vietnam and other ASEAN emerging markets. Keep the bio and interests in `index.qmd`, and the site description in both `index.qmd` and `_quarto.yml`, in line with this.
+**Research focus:** the Vietnamese macroeconomy (monetary policy, exchange rates, interest rates, government bond markets), and how US and Chinese policy and geopolitical shifts affect Vietnam and other ASEAN emerging markets. Keep the bio and interests in `index.qmd`, the summary in `cv.qmd`, and the site description in both `index.qmd` and `_quarto.yml`, in line with this.
 
 ## Rules
 
@@ -34,7 +34,7 @@ Personal academic website of Hieu Nguyen, a macroeconomic research analyst in Ho
 
 ## Conventions and pitfalls
 
-- **Reports:** start from the template. Main categories: China, ASEAN, Global Macro, FX & Rates. Key takeaways: 3 to 5 bullets. Always keep a Data sources section and a source note under each figure and table.
+- **Reports:** start from the template. Main categories: Vietnam, China, ASEAN, Global Macro, FX & Rates. Key takeaways: 3 to 5 bullets. Always keep a Data sources section and a source note under each figure and table.
 - **"How to cite"** is Quarto's citation appendix, renamed in `reports/_metadata.yml`. Do not write it by hand.
 - **Report tags** use the custom key `report-tags` (one string). Quarto's own `tags` must be a list, which the report list prints without spaces.
 - **Papers** use `date-shown`, not `date`. Quarto parses `date` and shows "Invalid Date" for free text.
