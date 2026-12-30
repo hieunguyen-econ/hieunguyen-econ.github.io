@@ -6,8 +6,8 @@
 # ------------------------------------------------------------------
 contact-links:
   email: ""      # example: "name@example.com"
-  linkedin: ""   # example: "https://www.linkedin.com/in/your-name"
-  orcid: ""      # example: "https://orcid.org/0000-0000-0000-0000"
+  linkedin: "https://www.linkedin.com/in/hieunguyen-econ"   # example: "https://www.linkedin.com/in/your-name"
+  orcid: "https://orcid.org/0009-0007-2242-8875"      # example: "https://orcid.org/0000-0000-0000-0000"
   ssrn: ""       # example: "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=0000000"
   scholar: ""    # example: "https://scholar.google.com/citations?user=XXXXXXXX"
   github: "https://github.com/hieunguyen-econ"
