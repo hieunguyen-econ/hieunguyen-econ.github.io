@@ -1,6 +1,6 @@
 ---
 pagetitle: "Hieu Nguyen | Macroeconomics"
-description: "Hieu Nguyen is a macroeconomic research analyst working on global macroeconomics, the US and Chinese economy, and monetary policy and exchange rates in ASEAN."
+description: "Hieu Nguyen is a macroeconomic research analyst working on the Vietnamese macroeconomy, monetary policy, exchange rates and government bond markets, and spillovers from the US and China."
 image: images/og-default.png
 listing:
   id: latest-reports
@@ -24,7 +24,7 @@ listing:
 
 [Macroeconomic Research Analyst, Ho Chi Minh City, Vietnam]{.home-role}
 
-I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My work covers global macroeconomics, with a focus on the US and Chinese economy. I am especially interested in monetary policy and exchange rates in ASEAN, and in how geopolitics shapes business cycles. This site collects my research papers and macro reports.
+I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My research focuses on the Vietnamese macroeconomy, including monetary policy, exchange rates, interest rates, and government bond markets. I am also interested in the US and Chinese economies, and in how their policy decisions and geopolitical shifts affect Vietnam and other emerging markets in ASEAN. This site collects my research papers and macro reports.
 
 {{< profile-links >}}
 ::::
@@ -32,9 +32,10 @@ I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My wor
 
 ## Research interests
 
-- Global macroeconomics
-- The US and Chinese economy
-- Monetary policy and exchange rates in ASEAN
+- Vietnamese macroeconomy
+- Monetary policy and exchange rates in Vietnam
+- Interest rates and government bond markets
+- The US and Chinese economies and their spillovers to Vietnam and ASEAN
 - Geopolitics and business cycles
 
 ## Latest reports

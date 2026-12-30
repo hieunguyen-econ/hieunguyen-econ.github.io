@@ -2,6 +2,8 @@
 
 Personal academic website of Hieu Nguyen, a macroeconomic research analyst in Ho Chi Minh City. Quarto website, published to GitHub Pages at https://hieunguyen-econ.github.io.
 
+**Research focus:** the Vietnamese macroeconomy (monetary policy, exchange rates, interest rates, government bond markets), and how US and Chinese policy and geopolitical shifts affect Vietnam and other ASEAN emerging markets. Keep the bio and interests in `index.qmd`, and the site description in both `index.qmd` and `_quarto.yml`, in line with this.
+
 ## Rules
 
 - **Never name the owner's employer** anywhere: pages, metadata, commit messages, PDFs.
