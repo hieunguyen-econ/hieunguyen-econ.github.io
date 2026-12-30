@@ -47,7 +47,7 @@ Open `_links.yml` and put each link between the quotation marks:
   linkedin: "https://www.linkedin.com/in/your-name"
 ```
 
-A link left empty shows as a grey icon. Your email will be public, so choose an address you are happy to share.
+A link left empty shows as a grey icon. Your email will be public, so choose an address you are happy to share. Write it with `[at]` instead of `@`, like this: `name [at] example.com`. Visitors see the normal address, but simple spam bots cannot read it.
 
 ## How to add a new report
 

@@ -25,7 +25,8 @@ Personal academic website of Hieu Nguyen, a macroeconomic research analyst in Ho
 | `reports/_template/index.qmd` | Template to copy for a new report (not rendered) |
 | `reports/<YYYY-MM-topic>/index.qmd` | One folder per report, with its images and PDF |
 | `cv.qmd`, `contact.qmd`, `404.qmd` | Other pages |
-| `_lua/profile-links.lua` | `{{< profile-links >}}` shortcode |
+| `_lua/profile-links.lua` | `{{< profile-links >}}` and `{{< email-address >}}` shortcodes |
+| `_lua/email.js` | Rebuilds the hidden email address in the browser |
 | `_lua/report.lua` | Adds the Download PDF button and tags to reports |
 | `assets/base.scss`, `light.scss`, `dark.scss` | Design rules; colors for each mode |
 | `assets/fonts.css`, `assets/fonts/` | Self-hosted fonts |
@@ -40,6 +41,7 @@ Personal academic website of Hieu Nguyen, a macroeconomic research analyst in Ho
 - **Papers** use `date-shown`, not `date`. Quarto parses `date` and shows "Invalid Date" for free text.
 - The `KEEP` entry in `research.yml` is hidden. Without it, an empty file breaks the build.
 - **Links** are under `contact-links`. The key `profile` is reserved by Quarto.
+- **Email** is hidden from spam bots. Write it with `[at]` in `_links.yml`, and never put the plain address in any file, commit message or pull request.
 - **`description`** feeds search results, link previews and the report list. CSS hides it on the page itself.
 - `author` is set in each report, not globally, or every page would show an author line.
 - A report's first figure becomes its link preview image. Set `image:` in its header to override this.
