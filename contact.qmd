@@ -1,0 +1,10 @@
+---
+title: "Contact"
+description: "How to contact Hieu Nguyen: email and professional profiles."
+---
+
+I welcome comments on my work and questions about my research. Email is the best way to reach me.
+
+{{< profile-links >}}
+
+Based in Ho Chi Minh City, Vietnam (UTC+7).
