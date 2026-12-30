@@ -1,0 +1,66 @@
+---
+title: "[SAMPLE] Title of the Report"
+subtitle: "Subtitle of the report"
+date: 2026-12-30
+author: Hieu Nguyen
+categories: [Global Macro]
+report-tags: "sample, template"
+description: "Sample report that shows the layout. It contains placeholder text only, with no data or findings."
+abstract: |
+  This is placeholder text. The abstract states the question, the approach and the main result in one short paragraph.
+pdf: report.pdf
+# The next lines keep this sample out of Google. Do not copy them to real reports.
+google-scholar: false
+include-in-header:
+  text: '<meta name="robots" content="noindex">'
+---
+
+::: {.callout-warning title="This is a sample"}
+This page only shows how a report looks. All text is placeholder text, and it contains no real data or findings.
+:::
+
+::: {.key-takeaways}
+## Key takeaways
+
+- First key point, in one sentence.
+- Second key point, in one sentence.
+- Third key point, in one sentence.
+:::
+
+## Introduction
+
+Write your introduction here. This sentence shows a footnote.[^1]
+
+[^1]: Write the footnote text here.
+
+## Main analysis
+
+Write your analysis here. Refer to a figure by its label, like this: @fig-one. Refer to a table the same way: @tbl-one. The numbers are added for you.
+
+![Title of the figure](figure-1.png){#fig-one fig-alt="Describe the chart in one sentence for readers who cannot see it."}
+
+[*Source:* name of the data source.]{.source-note}
+
+| Column A | Column B | Column C |
+|:---------|---------:|---------:|
+| Row 1    |   Value  |   Value  |
+| Row 2    |   Value  |   Value  |
+
+: Title of the table {#tbl-one}
+
+[*Source:* name of the data source.]{.source-note}
+
+You can write math inside a line, such as $x_t$, or as a numbered equation, such as @eq-one:
+
+$$
+y_t = \alpha + \beta x_t + \varepsilon_t
+$$ {#eq-one}
+
+## Conclusion
+
+Write your conclusion here.
+
+## Data sources
+
+- Name of source 1, name of series, date accessed.
+- Name of source 2, name of series, date accessed.

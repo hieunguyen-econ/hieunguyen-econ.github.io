@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  # Only these pages are built. README.md and CLAUDE.md stay off the website.
+  render:
+    - "*.qmd"
+    - "reports/**/*.qmd"
+    - "!reports/_template/"
+  resources:
+    - robots.txt
+    - files/
+
+metadata-files:
+  - _links.yml
+
+lang: en
+website:
+  title: "Hieu Nguyen | Macroeconomics"
+  description: "Hieu Nguyen is a macroeconomic research analyst working on global macroeconomics, the US and Chinese economy, and monetary policy and exchange rates in ASEAN."
+  site-url: https://hieunguyen-econ.github.io
+  favicon: images/favicon.png
+  image: images/og-default.png
+  image-alt: "Hieu Nguyen, Macroeconomics"
+  open-graph:
+    locale: en_US
+  twitter-card:
+    card-style: summary_large_image
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    title: "Hieu Nguyen"
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: "Reports & Analysis"
+        href: reports/index.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    border: true
+    center: "© Hieu Nguyen. Views expressed are my own and do not represent those of any institution I am affiliated with."
+
+shortcodes:
+  - _lua/profile-links.lua
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/base.scss, assets/light.scss]
+      dark: [cosmo, assets/base.scss, assets/dark.scss]
+    respect-user-color-scheme: true
+    css: assets/fonts.css
+    toc: false
+    anchor-sections: true
+    smooth-scroll: false
+    link-external-newwindow: true
+    reference-location: document
+    html-math-method: mathjax

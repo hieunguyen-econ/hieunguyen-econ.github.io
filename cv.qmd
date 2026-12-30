@@ -1,0 +1,10 @@
+---
+title: "Curriculum Vitae"
+description: "Curriculum vitae of Hieu Nguyen, macroeconomic research analyst based in Ho Chi Minh City, Vietnam."
+---
+
+I am a macroeconomic research analyst based in Ho Chi Minh City, Vietnam. My research interests are global macroeconomics, the US and Chinese economy, monetary policy and exchange rates in ASEAN, and how geopolitics shapes business cycles.
+
+[Download CV (PDF)](files/cv.pdf){.btn .btn-primary}
+
+See also my [research papers](research.qmd) and [reports and analysis](reports/index.qmd).

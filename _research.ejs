@@ -1,0 +1,43 @@
+```{=html}
+<%
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const sections = ["Working Papers", "Publications", "Work in Progress"];
+for (const item of items) {
+  if (item.section === "KEEP") continue; // see the note in research.yml
+  if (!sections.includes(item.section)) {
+    throw new Error(`research.yml: "${item.title}" has section "${item.section}". Use one of: ${sections.join(", ")}.`);
+  }
+}
+%>
+```
+<% for (const section of sections) { const papers = items.filter((i) => i.section === section); %>
+
+## <%= section %>
+
+<% if (papers.length === 0) { %>
+[No entries yet.]{.empty-section}
+<% } %>
+<% for (const p of papers) { %>
+
+::: {.paper}
+
+```{=html}
+<% if (p.example) { %><p class="example-flag">Example entry: placeholder text, not a real paper.</p><% } %>
+<h3 class="paper-title"><%= esc(p.title) %></h3>
+<p class="paper-meta"><%= [p["date-shown"], p.coauthors?.length ? "with " + [].concat(p.coauthors).join(", ") : "", p.venue].filter(Boolean).map(esc).join(" &middot; ") %></p>
+<% if (p.abstract) { %><details class="paper-abstract"><summary>Abstract</summary><% } %>
+```
+
+<%= p.abstract ?? "" %>
+
+```{=html}
+<% if (p.abstract) { %></details><% } %>
+<p class="paper-buttons">
+<% for (const [key, label] of [["pdf", "PDF"], ["ssrn", "SSRN"], ["slides", "Slides"]]) { if (p[key]) { %><a class="btn btn-sm btn-outline-primary" href="<%= esc(p[key]) %>" aria-label="<%= label %>: <%= esc(p.title) %>"><%= label %></a>
+<% } } %>
+</p>
+```
+
+:::
+
+<% } } %>

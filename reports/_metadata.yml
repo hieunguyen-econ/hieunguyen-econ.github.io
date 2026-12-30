@@ -1,0 +1,14 @@
+# Settings shared by every report. Applies to all pages in this folder.
+filters:
+  - ../_lua/report.lua
+toc: true
+toc-title: "Contents"
+date-format: "D MMMM YYYY"
+citation:
+  type: report
+google-scholar: true
+fig-cap-location: top
+tbl-cap-location: top
+language:
+  section-title-citation: "How to cite"
+  appendix-attribution-cite-as: "Suggested citation:"

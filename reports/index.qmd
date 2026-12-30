@@ -1,0 +1,24 @@
+---
+title: "Reports & Analysis"
+description: "Macro reports by Hieu Nguyen on China, ASEAN, global macro, and FX and rates."
+citation: false
+listing:
+  id: all-reports
+  contents: "*/index.qmd"
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: [title, description, categories, report-tags]
+  fields: [date, title, description, categories, report-tags]
+  page-size: 15
+  date-format: "D MMMM YYYY"
+  feed:
+    title: "Hieu Nguyen | Reports & Analysis"
+    description: "Macro reports on China, ASEAN, global macro, and FX and rates."
+---
+
+Reports on the global economy, China, ASEAN, and currency and interest rate markets. [Subscribe by RSS](index.xml).
+
+::: {#all-reports}
+:::

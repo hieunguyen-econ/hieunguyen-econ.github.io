@@ -1,0 +1,33 @@
+# ------------------------------------------------------------------
+# YOUR PAPERS. This one file fills the whole Research page.
+#
+# To add a paper: copy the example block below, paste it at the end
+# of the file, and change the text. Keep the spaces at the start of
+# each line exactly as they are. Papers appear in the order used here.
+#
+#   section    one of:  Working Papers | Publications | Work in Progress
+#   title      paper title, in quotation marks
+#   date-shown any text, in quotation marks: "2026", "March 2026"
+#   coauthors  optional, e.g. ["First Author", "Second Author"]
+#   venue      optional, e.g. a journal name or "Under review"
+#   abstract   text under "abstract: |", each line starting with 4 spaces
+#   pdf, ssrn, slides   optional: a web link, or a file such as
+#                       "files/my-paper.pdf". Leave out to hide a button.
+#   example    only for the example entry. Do not use it for real papers.
+# ------------------------------------------------------------------
+
+# Keep the next line. It is not shown, but the site needs it when there are no papers.
+- section: "KEEP"
+
+- section: "Working Papers"
+  title: "Title of an Example Paper"
+  date-shown: "Month Year"
+  coauthors: ["Co-author Name"]
+  venue: "Status or journal name"
+  abstract: |
+    This is placeholder text. Replace it with the abstract of your paper.
+    An abstract may include math, such as $y_t = \alpha + \beta x_t + \varepsilon_t$.
+  pdf: "files/placeholder.pdf"
+  ssrn: "https://www.ssrn.com/"
+  slides: "files/placeholder.pdf"
+  example: true

@@ -1,0 +1,13 @@
+---
+title: "Page not found"
+description: "This page could not be found."
+---
+
+The page you are looking for does not exist or has moved.
+
+Try the search icon at the top of the page, or go to one of these:
+
+- [Home](/index.qmd)
+- [Research](/research.qmd)
+- [Reports & Analysis](/reports/index.qmd)
+- [Contact](/contact.qmd)

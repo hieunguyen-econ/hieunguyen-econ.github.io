@@ -1,0 +1,14 @@
+---
+title: "Research"
+description: "Working papers, publications and work in progress by Hieu Nguyen on macroeconomics, monetary policy and exchange rates."
+listing:
+  id: papers
+  contents: research.yml
+  template: _research.ejs
+  sort: false
+---
+
+<!-- Do not add papers here. Add them in research.yml. -->
+
+::: {#papers}
+:::

@@ -1,0 +1,58 @@
+---
+title: "Title of the report"
+subtitle: "Subtitle of the report"
+date: 2026-01-31                  # Year-Month-Day
+author: Hieu Nguyen
+categories: [China]               # China, ASEAN, Global Macro, FX & Rates
+report-tags: "tag one, tag two"
+description: "One or two sentences. Shown in the reports list and in link previews."
+abstract: |
+  Write the abstract here. Start each line with two spaces.
+pdf: report.pdf                   # Name of the PDF you upload to this folder
+---
+
+::: {.key-takeaways}
+## Key takeaways
+
+- First key point, in one sentence.
+- Second key point, in one sentence.
+- Third key point, in one sentence.
+:::
+
+## Introduction
+
+Write your introduction here. This sentence shows a footnote.[^1]
+
+[^1]: Write the footnote text here.
+
+## Main analysis
+
+Write your analysis here. Refer to a figure by its label, like this: @fig-one. Refer to a table the same way: @tbl-one. The numbers are added for you.
+
+![Title of the figure](figure-1.png){#fig-one fig-alt="Describe the chart in one sentence for readers who cannot see it."}
+
+[*Source:* name of the data source.]{.source-note}
+
+| Column A | Column B | Column C |
+|:---------|---------:|---------:|
+| Row 1    |   Value  |   Value  |
+| Row 2    |   Value  |   Value  |
+
+: Title of the table {#tbl-one}
+
+[*Source:* name of the data source.]{.source-note}
+
+You can write math inside a line, such as $x_t$, or as a numbered equation, such as @eq-one:
+
+$$
+y_t = \alpha + \beta x_t + \varepsilon_t
+$$ {#eq-one}
+
+## Conclusion
+
+Write your conclusion here.
+
+## Data sources
+
+- Name of source 1, name of series, date accessed.
+- Name of source 2, name of series, date accessed.

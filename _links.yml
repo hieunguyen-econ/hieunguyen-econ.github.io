@@ -1,0 +1,13 @@
+# ------------------------------------------------------------------
+# YOUR CONTACT LINKS
+# Type each link between the quotation marks, then commit.
+# An empty value ("") shows a grey "coming soon" icon, never a broken link.
+# These links appear on both the Home page and the Contact page.
+# ------------------------------------------------------------------
+contact-links:
+  email: ""      # example: "name@example.com"
+  linkedin: ""   # example: "https://www.linkedin.com/in/your-name"
+  orcid: ""      # example: "https://orcid.org/0000-0000-0000-0000"
+  ssrn: ""       # example: "https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=0000000"
+  scholar: ""    # example: "https://scholar.google.com/citations?user=XXXXXXXX"
+  github: "https://github.com/hieunguyen-econ"
